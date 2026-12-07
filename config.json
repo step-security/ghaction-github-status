@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "crazy-max/ghaction-github-status",
+    "synced_tag": "v5.0.0",
+    "synced_commit": "f0ef9e1cf727f9f76f8485f8c525fa03afc4ec02",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.12.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
