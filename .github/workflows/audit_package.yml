@@ -24,7 +24,7 @@ on:
       yarn_version:
         required: false
         type: string
-        default: "3.6.3"
+        default: "4.19.0"
       node_version:
         description: "Specify Node.js version (e.g., '18', '20', 'lts/*')"
         required: false
@@ -39,7 +39,7 @@ jobs:
       force: ${{ inputs.force || false }}
       base_branch: ${{ inputs.base_branch || 'main' }}
       script: ${{ inputs.script || 'yarn build' }}
-      yarn_version: ${{ inputs.yarn_version || '3.6.3' }}
+      yarn_version: ${{ inputs.yarn_version || '4.19.0' }}
       package_manager: ${{ inputs.package_manager || 'yarn' }}
       node_version: "${{ inputs.node_version || '24' }}"
 

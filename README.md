@@ -43,10 +43,10 @@ jobs:
     steps:
       -
         name: Check GitHub Status
-        uses: step-security/ghaction-github-status@v4
+        uses: step-security/ghaction-github-status@v5
       -
         name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 ```
 
 ### Trigger error if GitHub services are down
@@ -70,13 +70,13 @@ jobs:
     steps:
       -
         name: Check GitHub Status
-        uses: step-security/ghaction-github-status@v4
+        uses: step-security/ghaction-github-status@v5
         with:
           overall_threshold: minor
           pages_threshold: partial_outage
       -
         name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 ```
 
 ## Customizing
